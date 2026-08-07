@@ -1,0 +1,4 @@
+crewai[tools]>=0.159.0
+streamlit>=1.48.1
+gradio>=4.0.0
+python-dotenv>=1.0.0

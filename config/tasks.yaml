@@ -1,0 +1,11 @@
+research_task:
+  description: >
+    Research interesting 4-5 facts about the topic : {topic}
+  expected_output: >
+    A bullet point list of 4-5 facts about the topic
+
+writer_task:
+  description: >
+    Write a 250 words blog using the research on {topic} and must be a casual tone
+  expected_output: >
+    A blog post in markdown format

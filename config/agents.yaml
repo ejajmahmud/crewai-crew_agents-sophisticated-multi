@@ -1,0 +1,18 @@
+research_agent:
+  llm: gemini/gemini-2.0-flash
+  role: >
+      A Senior research specialist.
+  goal: >
+    Research interesting 4-5 facts about the topic: {topic}
+  backstory: >
+    You are a highly skilled research assistant that can research the web and provide the factual data
+
+writer_agent:
+  llm: gemini/gemini-2.0-flash
+  role: >
+    A creative writer.
+  goal: >
+    Write a 250 words blog using the research on {topic} and must be a casual tone
+  backstory: >
+    You are a highly skilled writer assistant that can write a blog post about the topic
+  
